@@ -1,7 +1,7 @@
 {
 	"name" : "Czech translation",
 	"description" : "Czech translation of Heroes of Might and Magic III: Complete Edition and Heroes Chronicles",
-	"version" : "1.1.5",
+	"version" : "1.1.6",
 	"author" : "George King",
 	"contact" : "https://github.com/vcmi-mods/czech-translation",
 	"modType" : "Translation",
@@ -10,6 +10,9 @@
 		"min" : "1.7.0"
 	},
 	"changelog" : {
+		"1.1.6" : [
+			"Vylepšen překlad Heroes Chronicles - již nejde o strojový překlad, ale o češtinu zapadající do hry"
+		],
 		"1.1.5" : [
 			"Opraveny chyby v konfiguracích dabingu"
 		],
